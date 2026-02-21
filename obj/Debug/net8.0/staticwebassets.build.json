@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "91iowiTOMPFv/KiwB4lmss11EIHYQ4amwcNbgGq/tKo=",
+  "Source": "SmartAttendance.Api",
+  "BasePath": "_content/SmartAttendance.Api",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
